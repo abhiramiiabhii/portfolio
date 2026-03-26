@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Abhirami, B.Tech student">
+    <title>MY PORTFOLIO </title>
+
+    <!-- CSS LINK -->
+  <style>
+/* Paste all your style.css code here */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #eef2ff, #fff5f0);
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background: #2c3e50;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: white;
+    color: #2c3e50;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Text */
+p, li {
+    color: #333;
+}
+
+/* Cards */
+/* Project & Certificate Blocks (same as Skills) */
+.project, .cert-card {
+    background: #f0f4ff;  /* same soft blue/grey as Skills blocks */
+    color: #2c3e50;        /* dark text for readability */
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #4a90e2; /* professional accent */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.project:hover, .cert-card:hover {
+    background: #dce6ff;  /* slightly darker on hover */
+    transform: scale(1.02);
+}
+
+.project strong, .cert-card strong {
+    display: block;
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 4px;
+}
+
+.project p, .cert-card p {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+.project:hover, .cert-card:hover {
+    background: #f4f8ff;
+    transform: scale(1.02);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #4a90e2;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #357abd;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #4a90e2;
+    color: white;
+    padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        margin: 10px;
+    }
+}
+
+/* Skills Section */
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 0;
+    margin-top: 15px;
+    list-style: none;
+}
+
+.skills-list li {
+    background: #f0f4ff; /* soft blue/grey visible block */
+    color: #2c3e50;       /* dark text for readability */
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #4a90e2; /* professional accent */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.skills-list li:hover {
+    background: #dce6ff; /* slightly darker on hover */
+    transform: scale(1.03);
+}
+
+.skills-list li strong {
+    display: block;
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 4px;
+}
+
+.skills-list li p {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ABHIRAMI RAMESAN</h1>
+    <p>Welcome to my personal portfolio</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an enthusiastic beginner in web development. I am interested in exploring new technologies 
+        and improving my knowledge step by step. I enjoy creating simple and clean web pages.
+    </p>
+    <p>
+        I am currently a B.Tech student and passionate about building my career in the technology field.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <ul class="skills-list">
+        <li>
+            <strong>HTML:</strong>
+            I use HTML to build the basic structure of web pages in a clear and organized way.
+        </li>
+
+        <li>
+            <strong>CSS:</strong>
+            I use CSS to design attractive layouts and improve the overall look of my websites.
+        </li>
+
+        <li>
+            <strong>C Programming:</strong>
+            I have basic knowledge of C and use it to improve my logic and problem-solving skills.
+        </li>
+
+        <li>
+            <strong>Python:</strong>
+            I am learning Python to write simple programs and strengthen my coding fundamentals.
+        </li>
+    </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <strong>Neuro Study AI</strong>
+        <p>
+            Developed an AI-based tool that converts study notes into quizzes and flashcards.
+            It helps improve learning through interactive methods.
+        </p>
+    </div>
+
+    <div class="project">
+        <strong>Digital Ear</strong>
+        <p>
+            Designed a sound level detector system to identify and respond to sound signals.
+            It helps in monitoring sound levels effectively.
+        </p>
+    </div>
+
+    <div class="project">
+        <strong>Portfolio Website</strong>
+        <p>
+            Created a personal portfolio using HTML and CSS to showcase my skills and projects.
+            It helped me understand web design and layout structure.
+        </p>
+    </div>
+
+    <div class="project">
+        <strong>Web Page Design Practice</strong>
+        <p>
+            Designed sample web pages to practice layout and styling using HTML and CSS.
+            This improved my confidence in front-end development.
+        </p>
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+    <h2>Certificates</h2>
+
+    <div class="cert-card">
+        <strong>NASSCOM Digital 101</strong>
+        <p>Learned basics of digital technology and trends.</p>
+    </div>
+
+    <div class="cert-card">
+        <strong>Infosys Springboard</strong>
+        <p>Completed courses to improve technical knowledge.</p>
+    </div>
+    <div class="cert-card">
+    <strong>IEEE Membership</strong>
+    Recognized as a member of IEEE, staying updated with technology and research.
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>Email: abhiramiramesan2008@gmail.com</p>
+    <p>Phone: +91 7907684240</p>
+    <p>Address: Kannavil koroth Manneri, Koshavanvayal(PO) 670593 </p>
+
+    <a href="https://www.linkedin.com/in/abhirami-ramesan-0859b4379" target="_blank" class="btn">
+        Visit my LinkedIn
+    </a>
+
+    <p>
+        Feel free to connect with me for learning opportunities and collaboration.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Abhirami</p>
+</footer>
+
+</body>
+</html>
